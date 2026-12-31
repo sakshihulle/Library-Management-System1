@@ -76,17 +76,11 @@ A user story is Ready when:
 
 A user story is Done when:
 - [] Implementation is completed.
-- 
 - [] Code is reviewed.
-- 
 - [] Acceptance criteria are satisfied.
-- 
 - [] Unit testing is completed.
-- 
 - [] No critical bugs remain.
-- 
 - [] Documentation is updated.
-- 
 - [] Feature is deployed to the test environment.
 
 

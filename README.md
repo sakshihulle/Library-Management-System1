@@ -38,17 +38,23 @@ As an Admin, I want reports, so that library usage can be monitored.
 
 ### US-01: Search Books 
 -Give the student is logged in
+
 -When the student searches for a book
+
 -Then matching books should be displayed.
 
 ### US-02: Issue Books
 -Given the student is logged in and the book is available
+
 -When the student request to issue the book
+
 -Then the book should be issued successfully.
 
 ### US:03: Add Books
 -Given the librarian is logged in
+
 -When valid book details are submitted
+
 -Then the new book should be added to the system.
 
 ## 4. Definition of Ready (DoR)

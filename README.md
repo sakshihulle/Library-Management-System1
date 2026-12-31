@@ -60,17 +60,17 @@ As an Admin, I want reports, so that library usage can be monitored.
 ## 4. Definition of Ready (DoR)
 
 A user story is Ready when:
--[] Story description is clear.
+- [] Story description is clear.
 
--[] Acceptance criteria are defined.
+- [] Acceptance criteria are defined.
 
--[] Stakeholder is identified.
+- [] Stakeholder is identified.
 
--[] Business value is understood.
+- [] Business value is understood.
 
--[] Dependencies are identified.
+- [] Dependencies are identified.
 
--[] Story is estimated by the team.
+- [] Story is estimated by the team.
 
 ## 5. Definition of Done(DoD)
 
@@ -84,9 +84,6 @@ A user story is Done when:
 - [] Feature is deployed to the test environment.
 
 
-##5. Definition of Done(DoD)
-A user story is Done when:
--[] Implementation 
 
 
 

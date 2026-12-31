@@ -7,10 +7,11 @@ Library Management System
 To develop a Library Management System that allows students to search and issue books, librarians to manage books, and administrators to manage books, and administrators to manage users and generate reports.
 
 ## 1. Stakeholders
-stakeholder role
-student searches and issues books
-Librarian Adds books and updates availability
-Admin Manages users and monitors reports
+|stakeholder | role |
+|---|---|
+|student | searches and issues books |
+|Librarian | Adds books and updates availability |
+|Admin | Manages users and monitors reports |
 
 ## 2. User Stories 
 
@@ -59,6 +60,18 @@ A user story is Ready when:
 -[] Business value is understood.
 -[] Dependencies are identified.
 -[] Story is estimated by the team.
+
+## 5. Definition of Done(DoD)
+
+A user story is Done when:
+- [] Implementation is completed.
+- [] Code is reviewed.
+- [] Acceptance criteria are satisfied.
+- [] Unit testing is completed.
+- [] No critical bugs remain.
+- [] Documentation is updated.
+- [] Feature is deployed to the test environment.
+
 
 ##5. Definition of Done(DoD)
 A user story is Done when:
